@@ -1,6 +1,6 @@
 # Hola, soy Selva Natalia Benítez Peláez 👋
 
-Técnica Auxiliar en **Análisis y Desarrollo de Software** (CESDE, 2026), de Marinilla, Antioquia, Colombia.
+Estudiante de **Bioingeniería** en la Universidad de Antioquia y Técnica Auxiliar en **Análisis y Desarrollo de Software** (CESDE, 2026), de Marinilla, Antioquia, Colombia.
 
 Me gusta entender cómo funcionan las cosas y construir soluciones paso a paso. Hoy estoy enfocada en aprender **inteligencia artificial, automatización y ciberseguridad**, al igual que seguir puliendo las bases de programación.
 
@@ -22,11 +22,20 @@ Me gusta entender cómo funcionan las cosas y construir soluciones paso a paso. 
 | [Servicio_inventario_backend](https://github.com/SelvaBenitez/Servicio_inventario_backend) | Servicio backend para gestión de inventario | Java |
 | [help_desk_cesde](https://github.com/CESDE2026FINAL/help_desk_cesde) | Portal de ayuda para CESDE, hecho en equipo | Java |
 
+## 🎓 Formación
+
+- **Bioingeniería** — Universidad de Antioquia (en curso)
+- **Técnica Auxiliar en Análisis y Desarrollo de Software** — CESDE, 2026
+- **Curso de Prompt Engineering** — Platzi, 2026
+- **Curso de Introducción a la Inteligencia Artificial** — Platzi, 2025
+- **Curso de Excel Avanzado para Análisis de Datos** — Platzi (en curso)
+
 ## 🌱 Lo que estoy aprendiendo ahora
 
 - Inteligencia artificial: asistentes, agentes y APIs de IA
 - Fundamentos de ciberseguridad
 - Automatización de tareas y desarrollos con Python
+- Análisis de datos con Excel y Python
 
 ## 📫 Contacto
 
