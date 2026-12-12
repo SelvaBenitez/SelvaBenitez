@@ -7,6 +7,7 @@ Bases de datos: PostgreSQL · MongoDB Atlas
 Datos: Pandas
 Herramientas: Git · GitHub · entornos virtuales de Python · ChatGPT · Gemini · Claude
 Metodologías: trabajo ágil y colaborativo con Git
+
 📂 Proyectos destacados
 Proyecto	Qué hace	Tecnologías
 Sistema-Hotel	Gestión de un hotel: registro de usuarios, habitaciones disponibles, check-in, check-out y facturas	JavaScript, PostgreSQL
@@ -14,10 +15,12 @@ Datos_Biomedicos_3	Genera y valida datos biomédicos, los organiza en archivos y
 Analisis-Pandas	Análisis de datos	Python, Pandas
 Servicio_inventario_backend	Servicio backend para gestión de inventario	Java
 help_desk_cesde	Portal de ayuda para CESDE, hecho en equipo	Java
+
 🌱 Lo que estoy aprendiendo ahora
 Inteligencia artificial: asistentes, agentes y APIs de IA
 Fundamentos de ciberseguridad
 Automatización de tareas y desarrollos con Python
+
 📫 Contacto
 Correo: selva.benitezp05@gmail.com
 Idiomas: español (nativo) · inglés (B2)
